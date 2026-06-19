@@ -1,0 +1,22 @@
+[
+  "merchant_category_其他",
+  "merchant_category_医疗",
+  "merchant_category_娱乐",
+  "merchant_category_旅行",
+  "merchant_category_零售",
+  "merchant_category_餐饮",
+  "card_type_debit",
+  "device_type_pos",
+  "device_type_web",
+  "amount",
+  "customer_age",
+  "customer_income",
+  "customer_credit_score",
+  "distance_from_home_km",
+  "transaction_count_24h",
+  "customer_tenure_days",
+  "card_age_days",
+  "is_weekend",
+  "is_night",
+  "previous_fraud_flag"
+]

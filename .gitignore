@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# Virtual environment
+.venv/
+venv/
+env/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Claude Code
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.local
+
+# Docker
+*.log
+
+# Data warehouse (local Spark/Iceberg data)
+warehouse/
+
+# Model artifacts (binaries, generated reports, runtime logs)
+models/**/*.pkl
+models/**/*.joblib
+models/**/*.h5
+models/**/*.pb
+models/**/*.onnx
+models/**/*.pt
+models/**/*.pth
+models/evaluation_report.json
+models/model_comparison.json
+models/promotion_log.json
+models/registry/
